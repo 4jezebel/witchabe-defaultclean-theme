@@ -1243,3 +1243,4 @@ C:\Dev\Witchabe\nopCommerce\nopCommerce_4.90.8_Source\src\Presentation\Nop.Web\o
 C:\Dev\Witchabe\nopCommerce\nopCommerce_4.90.8_Source\src\Presentation\Nop.Web\obj\Debug\net9.0\Nop.Web.pdb
 C:\Dev\Witchabe\nopCommerce\nopCommerce_4.90.8_Source\src\Presentation\Nop.Web\obj\Debug\net9.0\Nop.Web.genruntimeconfig.cache
 C:\Dev\Witchabe\nopCommerce\nopCommerce_4.90.8_Source\src\Presentation\Nop.Web\obj\Debug\net9.0\ref\Nop.Web.dll
+C:\Dev\Witchabe\nopCommerce\nopCommerce_4.90.8_Source\src\Presentation\Nop.Web\obj\Debug\net9.0\Nop.Web.sourcelink.json

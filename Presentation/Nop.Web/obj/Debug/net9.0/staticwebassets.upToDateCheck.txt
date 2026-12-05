@@ -618,18 +618,21 @@ C:\Dev\Witchabe\nopCommerce\nopCommerce_4.90.8_Source\src\Presentation\Nop.Web\w
 C:\Dev\Witchabe\nopCommerce\nopCommerce_4.90.8_Source\src\Presentation\Nop.Web\wwwroot\lib_npm\moment\locale\cv.js
 C:\Dev\Witchabe\nopCommerce\nopCommerce_4.90.8_Source\src\Presentation\Nop.Web\wwwroot\lib_npm\@fortawesome\fontawesome-free\css\regular.min.css
 wwwroot\.well-known\Index.htm
-wwwroot\bundles\'css'2buk0lsqzchwzxgejb57cq.styles.css__HyJ8MPWzxbtub1cjyuJV9c2q40k.cache
+wwwroot\bundles\'css'2buk0lsqzchwzxgejb57cq.styles.css__gbKJM-3Zj7wIL_9cp3HnO-O5SkI.cache
 wwwroot\bundles\'css'2makluqcbjjrq2e8yc6jnq.styles.css__2Vuhv33TSj5HHm4dPOiYDRnM4Mw.cache
 wwwroot\bundles\'css'g1zi9_0fmu4ef6tci-ybtw.styles.css__tJ8sPwjgReQlUbWn-YJGsrtrh4Y.cache
-wwwroot\bundles\'css'gepezqfisdb082boebdxpq.styles.css__SOAQqywGXydaZLNpLRFU0pU6n5w.cache
+wwwroot\bundles\'css'gepezqfisdb082boebdxpq.styles.css__JWYKXcUzZR4ZbltGfpUqnUCeaY0.cache
 wwwroot\bundles\'css'h3od5j_krejpo2qkbl1kgq.styles.css__Sc4GJfwczOtnaUt9YZEakq71lg8.cache
 wwwroot\bundles\'css'i5clelr-8m3ym7ncuqvosw.styles.css__vQBo4ZhQWzTpflqmc7VSm1beQpI.cache
+wwwroot\bundles\'css'iotqmfck8irtkdbcz_uqaw.styles.css__PHfXW_mcBW2V59li21I4C9z8trU.cache
 wwwroot\bundles\'css'o4ynslmy4z4ubmqsmc7-da.styles.css___M7plqiDRYbE3bedmFcXbGjeobo.cache
 wwwroot\bundles\'css'ws7nj0xewle_twu0tmnzfw.styles.css__qxcFdIL1_fEC-FIRKXACFHMq-K0.cache
+wwwroot\bundles\'css'xjtfp6gunc3n44fpmxzaqq.styles.css__99PAuQTFoNbTBr-WBflFeiC6kZE.cache
 wwwroot\bundles\'css'z5fu5dnwa4l629gsvqhibw.styles.css__ghKRRFzayBgNzjodsC2tW2dxdLk.cache
 wwwroot\bundles\Index.htm
 wwwroot\bundles\'js'05ywdashvma-na2wupovxa.scripts.js__bV2IznneXSJkoOsbtF_u_0KGd24.cache
 wwwroot\bundles\'js'2iwxoqhdshqfo43ldwwcba.scripts.js__T--d1P3jzEYnzubY-f0N1c-l8Zk.cache
+wwwroot\bundles\'js'9zythtkf82p6mvzumaqwqa.scripts.js__xRXxQKjvtjjBcj2tU7IIrrpELvg.cache
 wwwroot\bundles\'js'blsiqmzhhmoqeo0kwvwk_a.scripts.js__sPsYhl5Q43Kzlglqt9g1NBIeKdM.cache
 wwwroot\bundles\'js'cjkceal7d8chik1yvvedwg.scripts.js__J0Hwwf3Aq7aE_OMuUm0JRKfZtIY.cache
 wwwroot\bundles\'js'gy18hhf82ihjyl_hk5ln4g.scripts.js__WKNWktw9eWD7B5cVba1RFtI9w2c.cache
@@ -1042,6 +1045,10 @@ wwwroot\images\thumbs\0000009_apparel.jpeg
 wwwroot\images\thumbs\0000009_apparel_450.jpeg
 wwwroot\images\thumbs\0000013_digital-downloads.jpeg
 wwwroot\images\thumbs\0000013_digital-downloads_450.jpeg
+wwwroot\images\thumbs\0000017_apple.jpeg
+wwwroot\images\thumbs\0000017_apple_420.jpeg
+wwwroot\images\thumbs\0000018_hp.jpeg
+wwwroot\images\thumbs\0000018_hp_420.jpeg
 wwwroot\images\thumbs\0000020_build-your-own-computer.jpeg
 wwwroot\images\thumbs\0000020_build-your-own-computer_415.jpeg
 wwwroot\images\thumbs\0000020_build-your-own-computer_75.jpeg
@@ -1107,8 +1114,18 @@ wwwroot\images\thumbs\0000075_100-physical-gift-card_75.jpeg
 wwwroot\images\thumbs\0000076_night-visions_75.jpeg
 wwwroot\images\thumbs\0000077_if-you-wait-donation_75.jpeg
 wwwroot\images\thumbs\0000078_science-faith_75.jpeg
-wwwroot\images\thumbs\0000079_banner_1.webp
-wwwroot\images\thumbs\0000080_banner_2.webp
+wwwroot\images\thumbs\0000081_WitchAbe Logo_100.webp
+wwwroot\images\thumbs\0000082_WitchAbe Logo_100.webp
+wwwroot\images\thumbs\0000083_WitchAbe Logo_100.webp
+wwwroot\images\thumbs\0000084_WitchAbe Logo.webp
+wwwroot\images\thumbs\0000084_WitchAbe Logo_100.webp
+wwwroot\images\thumbs\0000085_WitchAbe Logo.webp
+wwwroot\images\thumbs\0000085_WitchAbe Logo_100.webp
+wwwroot\images\thumbs\0000086_WitchAbe Logo2.png
+wwwroot\images\thumbs\0000086_WitchAbe Logo2_100.png
+wwwroot\images\thumbs\0000087_WitchAbe Home photo.webp
+wwwroot\images\thumbs\0000087_WitchAbe Home photo_100.webp
+wwwroot\images\thumbs\0000087_WitchAbe Home photo_200.webp
 wwwroot\images\thumbs\default-image_100.png
 wwwroot\images\thumbs\default-image_450.png
 wwwroot\images\thumbs\placeholder.txt
